@@ -5,6 +5,7 @@
   "description": "Workflows for a bank or credit card reconciliation that shows a discrepancy, or a beginning balance that is off: Claude asks for the amounts, runs the paired reconciliation calculator and gives tested QuickBooks Online steps.",
   "author": { "name": "Tickmark Works", "email": "support@tickmarkworks.com", "url": "https://tickmarkworks.com" },
   "homepage": "https://tickmarkworks.com/reconciliation-calculator/",
+  "privacyPolicyUrl": "https://tickmarkworks.com/privacy/#reconciliation-calculator",
   "license": "MIT",
   "keywords": ["bank reconciliation", "reconciliation discrepancy", "beginning balance", "QuickBooks Online", "bookkeeping"]
 }
